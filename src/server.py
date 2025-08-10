@@ -25,11 +25,11 @@ mcp.add_tool(water_complaint)
 if __name__=="__main__":
     mcp_server = mcp._mcp_server
 
-    app = mcp.stremable_http_app()
+    app = mcp.streamable_http_app()
 
     uvicorn.run(
         app,
         host = "0.0.0.0",
-        port = "8080",
+        port = 8080,
         log_level = "info",
     )
